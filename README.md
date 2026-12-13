@@ -1,83 +1,133 @@
-Industrial Adventure 2D
-Sobre o projeto
-Industrial Adventure 2D é um jogo de plataforma 2D desenvolvido na Unity utilizando a linguagem C#.
+# INDUSTRIAL ADVENTURE 2D
 
-O projeto foi criado como trabalho acadêmico da disciplina Game Development da UniFECAF.
+```text
++--------------------------------------------------------------+
+|                                                              |
+|   ___ _   _ ____  _   _ ____ _____ ____  ___    _    _       |
+|  |_ _| \ | |  _ \| | | / ___|_   _|  _ \|_ _|  / \  | |      |
+|   | ||  \| | | | | | | \___ \ | | | |_) || |  / _ \ | |      |
+|   | || |\  | |_| | |_| |___) || | |  _ < | | / ___ \| |___   |
+|  |___|_| \_|____/ \___/|____/ |_| |_| \_\___/_/   \_\_____|  |
+|                                                              |
+|                     ADVENTURE 2D                             |
+|                                                              |
+|             EXPLORE  >  COLLECT  >  SURVIVE                  |
+|                                                              |
++--------------------------------------------------------------+
+```
 
-O jogo apresenta uma aventura dentro de uma fábrica automatizada, onde um técnico precisa recuperar componentes eletrônicos, restaurar sistemas industriais e enfrentar um robô fora de controle.
+**Jogo de plataforma 2D com tematica de automacao industrial.**
 
- Fases do jogo
-Tela inicial
-Menu principal com as opções Jogar e Sair.
+Projeto academico desenvolvido para a disciplina de **Game Development da UniFECAF**, utilizando **Unity 6.3 LTS** e **C#**.
 
-Fase 1 - Entrada Industrial
-O jogador percorre plataformas, coleta três componentes eletrônicos e ativa um painel de controle para avançar.
+## Historia
 
-Fase 2 - Área Industrial
-O jogador enfrenta novos desafios de plataformas, recupera componentes e libera o acesso à próxima etapa.
+Uma falha atinge uma fabrica automatizada. O personagem precisa atravessar setores industriais, recuperar componentes, reativar paineis de controle e enfrentar um robo que saiu de controle.
 
-Fase 3 - Robô Fora de Controle
-O jogador enfrenta um robô industrial que o persegue automaticamente e realiza ataques com uma arma mecânica.
+## Fases
 
-O objetivo é defender-se, atacar e desativar o robô.
+```text
+[ MENU INICIAL ]
+       |
+       v
+[ FASE 1 - ENTRADA INDUSTRIAL ]
+  Plataformas + 3 componentes + painel
+       |
+       v
+[ FASE 2 - AREA INDUSTRIAL ]
+  Novo percurso + coleta + painel
+       |
+       v
+[ FASE 3 - ROBO FORA DE CONTROLE ]
+  Perseguicao + defesa + ataque
+       |
+       v
+[ MISSAO CONCLUIDA ]
+```
 
- Controles
-Tecla	Ação
-A / D	Movimentar
-Setas ← / →	Movimentar
-Espaço	Pular
-Shift	Correr
-J	Atacar
-K	Defender
- Funcionalidades
-Movimentação e física 2D.
-Sistema de corrida e salto.
-Detecção de chão.
-Animações de caminhada, corrida e ataque.
-Sistema de coleta de componentes.
-Pontuação acumulada.
-Transição entre fases.
-Inteligência artificial de perseguição.
-Ataques automáticos do robô.
-Sistema de defesa.
-Barras de vida do jogador e do inimigo.
-Efeitos sonoros e música ambiente.
-Tela de vitória e Game Over.
- Tecnologias utilizadas
-Unity 6.3 LTS
-C#
-Visual Studio Community
-TextMeshPro
-Git e GitHub
- Como abrir o projeto
-Instale o Unity Hub.
-Instale uma versão compatível do Unity 6.3 LTS.
-Clone ou baixe este repositório.
-Abra o Unity Hub.
-Selecione Add Project from Disk.
-Escolha a pasta do projeto.
-Aguarde a importação dos pacotes.
-Abra a cena Fase00_MenuIniciar.
- Recursos de áudio
-O projeto utiliza efeitos sonoros próprios.
+## Controles
 
-Algumas músicas comerciais utilizadas durante o desenvolvimento não estão incluídas neste repositório por questões de direitos autorais.
+| Tecla | Acao |
+|:--|:--|
+| `A` / `D` ou setas | Movimentar |
+| `Espaco` | Pular |
+| `Shift` + movimento | Correr |
+| `J` | Atacar |
+| `K` (segurar) | Defender |
 
- Objetivo acadêmico
-Demonstrar a aplicação prática dos conceitos de:
+## Recursos implementados
 
-Game Development.
-Programação orientada a objetos.
-Física e colisões 2D.
-Design de níveis.
-Animações e sprites.
-Inteligência artificial básica.
-Interfaces e feedback.
-Áudio e efeitos sonoros.
-👨 Autor
-Marco Pedro
+- Fisica 2D com `Rigidbody2D` e colisores.
+- Caminhada, corrida e salto com deteccao de solo.
+- Animacoes de personagem com `Animator` e sprites.
+- Coleta de componentes e pontuacao acumulada.
+- HUD com pontuacao e barras de vida.
+- Transicao de cenas mediante objetivos.
+- Robo inimigo que persegue o jogador.
+- Arma mecanica animada por codigo (Coroutine).
+- Ataque, defesa, dano e estados de vitoria/derrota.
+- Musica nas fases e efeitos sonoros.
+- Build executavel para Windows, testado pelo autor.
 
-Projeto acadêmico desenvolvido para a UniFECAF.
+## Estrutura do projeto
+
+```text
+IndustrialAdventure2D/
+|-- Assets/
+|   |-- Animations/
+|   |-- Audio/
+|   |-- Scenes/
+|   |-- Scripts/
+|   |-- Settings/
+|   |-- Sprites/
+|   `-- TextMesh Pro/
+|-- Packages/
+|-- ProjectSettings/
+|-- .gitignore
+`-- README.md
+```
+
+## Como abrir na Unity
+
+1. Instale o Unity Hub e uma versao compativel da Unity 6.3 LTS.
+2. Clone este repositorio:
+
+   ```bash
+   git clone https://github.com/marcosamambaia/IndustrialAdventure2D.git
+   ```
+
+3. No Unity Hub, selecione **Add project from disk** e escolha a pasta clonada.
+4. Aguarde a importacao dos pacotes.
+5. Abra `Assets/Scenes/Fase00_MenuIniciar.unity`.
+6. Pressione **Play**.
+
+> **Nota sobre audio:** musicas comerciais usadas na versao local de desenvolvimento nao estao neste repositorio. Portanto, certas trilhas podem estar ausentes ao abrir o projeto clonado. Nao distribua gravacoes de terceiros sem permissao.
+
+## Tecnologias
+
+`Unity 6.3 LTS`  |  `C#`  |  `Visual Studio`  |  `TextMeshPro`  |  `Git`
+
+## Creditos e licencas
+
+- **Desenvolvimento e programacao:** Marco Pedro (`marcosamambaia`).
+- **Efeitos de audio proprios:** `Entrada1.mp3` e `GRITO.mp3`, conforme informado pelo autor.
+- **Arte e outros recursos:** completar com autores, fontes e licencas dos assets utilizados antes de disponibilizar o projeto publicamente.
+
+## Status
+
+```text
+[OK] Menu inicial
+[OK] Tres fases
+[OK] Movimentacao e combate
+[OK] HUD, audio e animacoes
+[OK] Build Windows testado
+[  ] Creditos completos dos assets externos
+[  ] Verificacao do projeto em outro computador
+```
+
+---
+
+**Industrial Adventure 2D** | Projeto academico - UniFECAF
 
  Observações
 O projeto foi desenvolvido para fins educacionais.
