@@ -1,0 +1,43 @@
+# ==========================================
+# INDUSTRIAL ADVENTURE 2D
+# Projeto Unity - Game Development
+# ==========================================
+
+# Unity - arquivos temporarios
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+*.tmp
+
+# Builds gerados
+[Bb]uild/
+[Bb]uilds/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Musicas comerciais - nao publicar
+/Assets/Audio/Rob Zombie - Dragula (Lyrics).mp3*
+/Assets/Audio/Skillet - Monster (Official Video) - Atlantic Records.mp3*
+/Assets/Audio/WIND ROSE Diggy Diggy Hole.mp3*
+# Musicas comerciais - nao publicar
+/Assets/Audio/Rob Zombie - Dragula (Lyrics).mp3*
+/Assets/Audio/Skillet - Monster (Official Video) - Atlantic Records.mp3*
+/Assets/Audio/WIND ROSE Diggy Diggy Hole.mp3*

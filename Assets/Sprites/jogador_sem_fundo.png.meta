@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: abd80fecaeec736478ef1ad77e0bedad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7587113874976958361
+    second: jogador_sem_fundo_0
+  - first:
+      213: 4217082695383297631
+    second: jogador_sem_fundo_1
+  - first:
+      213: 1478496352853279080
+    second: jogador_sem_fundo_2
+  - first:
+      213: 8771213168564596623
+    second: jogador_sem_fundo_3
+  - first:
+      213: 7798476183704542857
+    second: jogador_sem_fundo_4
+  - first:
+      213: 6377358626722502417
+    second: jogador_sem_fundo_5
+  - first:
+      213: -1177997957599860557
+    second: jogador_sem_fundo_6
+  - first:
+      213: -4316806180887257429
+    second: jogador_sem_fundo_7
+  - first:
+      213: 2819747839946402209
+    second: jogador_sem_fundo_8
+  - first:
+      213: -7720709377977064802
+    second: jogador_sem_fundo_9
+  - first:
+      213: 652092232829692743
+    second: jogador_sem_fundo_10
+  - first:
+      213: 5258749711468659824
+    second: jogador_sem_fundo_11
+  - first:
+      213: -6970640203975936205
+    second: jogador_sem_fundo_12
+  - first:
+      213: -8710971089887098686
+    second: jogador_sem_fundo_13
+  - first:
+      213: 5175481343262661129
+    second: jogador_sem_fundo_14
+  - first:
+      213: -9129622063123354034
+    second: jogador_sem_fundo_15
+  - first:
+      213: -3251896393704913046
+    second: jogador_sem_fundo_16
+  - first:
+      213: -3058230250633603736
+    second: jogador_sem_fundo_17
+  - first:
+      213: 1520508544988634530
+    second: jogador_sem_fundo_18
+  - first:
+      213: 9071196200785526629
+    second: jogador_sem_fundo_19
+  - first:
+      213: 6416469150014034610
+    second: jogador_sem_fundo_20
+  - first:
+      213: 6729869489898253402
+    second: jogador_sem_fundo_21
+  - first:
+      213: -4038801769569739054
+    second: jogador_sem_fundo_22
+  - first:
+      213: -8168433535092149141
+    second: jogador_sem_fundo_23
+  - first:
+      213: -4024404865356633279
+    second: jogador_sem_fundo_24
+  - first:
+      213: 8436522898995308458
+    second: jogador_sem_fundo_25
+  - first:
+      213: -8777728763422761504
+    second: jogador_sem_fundo_26
+  - first:
+      213: -69988538848225845
+    second: jogador_sem_fundo_27
+  - first:
+      213: 2819320309248183749
+    second: jogador_sem_fundo_28
+  - first:
+      213: 5063626259554595428
+    second: jogador_sem_fundo_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jogador_sem_fundo_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 277
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997607cfed7da4960800000000000000
+      internalID: 7587113874976958361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 277
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ea4ce4e56168a30800000000000000
+      internalID: 4217082695383297631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_2
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 277
+        width: 38
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861c789799ca48410800000000000000
+      internalID: 1478496352853279080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_3
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 277
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f6589a7eb99b970800000000000000
+      internalID: 8771213168564596623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_4
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 277
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e9d0f55c0c93c60800000000000000
+      internalID: 7798476183704542857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_5
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 277
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117511fd1ede08850800000000000000
+      internalID: 6377358626722502417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 181
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8ef1f4919e6afe0800000000000000
+      internalID: -1177997957599860557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_7
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 181
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae110066af9714c0800000000000000
+      internalID: -4316806180887257429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_8
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 181
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a92e2488b1c12720800000000000000
+      internalID: 2819747839946402209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_9
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 181
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9266af0ab78ad490800000000000000
+      internalID: -7720709377977064802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 181
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bea9a4e62bc0900800000000000000
+      internalID: 652092232829692743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 181
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07407c22005daf840800000000000000
+      internalID: 5258749711468659824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_12
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 181
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33735f0aaaf434f90800000000000000
+      internalID: -6970640203975936205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_13
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 181
+        width: 33
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8059a42f96c1780800000000000000
+      internalID: -8710971089887098686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_14
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 89
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a15de5cd003d740800000000000000
+      internalID: 5175481343262661129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_15
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 89
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ea6f9ba111d4180800000000000000
+      internalID: -9129622063123354034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_16
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 89
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6748de8571fed2d0800000000000000
+      internalID: -3251896393704913046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 89
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86551ad4acbfe85d0800000000000000
+      internalID: -3058230250633603736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 89
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad5ef5377ee91510800000000000000
+      internalID: 1520508544988634530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 89
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fb1b322ec53ed70800000000000000
+      internalID: 9071196200785526629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_20
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 89
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2d6de22b0eb0950800000000000000
+      internalID: 6416469150014034610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_21
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 89
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cef1a05ac456d50800000000000000
+      internalID: 6729869489898253402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_22
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de9396603b43f7c0800000000000000
+      internalID: -4038801769569739054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_23
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 0
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64b1716af4e3ae80800000000000000
+      internalID: -8168433535092149141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_24
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 0
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b6010e8117628c0800000000000000
+      internalID: -4024404865356633279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_25
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 0
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa76016c0ec841570800000000000000
+      internalID: 8436522898995308458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_26
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 6
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed1571323e3f2680800000000000000
+      internalID: -8777728763422761504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_27
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 5
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc55a937bc9570ff0800000000000000
+      internalID: -69988538848225845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_28
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 0
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd48c442ec302720800000000000000
+      internalID: 2819320309248183749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jogador_sem_fundo_29
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 0
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462771c314d954640800000000000000
+      internalID: 5063626259554595428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b96e0b0e5c958c4f90e8ed7dcafa293
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":4.0},"gridSpriteSize":{"x":78.0,"y":86.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      jogador_sem_fundo_0: 7587113874976958361
+      jogador_sem_fundo_1: 4217082695383297631
+      jogador_sem_fundo_10: 652092232829692743
+      jogador_sem_fundo_11: 5258749711468659824
+      jogador_sem_fundo_12: -6970640203975936205
+      jogador_sem_fundo_13: -8710971089887098686
+      jogador_sem_fundo_14: 5175481343262661129
+      jogador_sem_fundo_15: -9129622063123354034
+      jogador_sem_fundo_16: -3251896393704913046
+      jogador_sem_fundo_17: -3058230250633603736
+      jogador_sem_fundo_18: 1520508544988634530
+      jogador_sem_fundo_19: 9071196200785526629
+      jogador_sem_fundo_2: 1478496352853279080
+      jogador_sem_fundo_20: 6416469150014034610
+      jogador_sem_fundo_21: 6729869489898253402
+      jogador_sem_fundo_22: -4038801769569739054
+      jogador_sem_fundo_23: -8168433535092149141
+      jogador_sem_fundo_24: -4024404865356633279
+      jogador_sem_fundo_25: 8436522898995308458
+      jogador_sem_fundo_26: -8777728763422761504
+      jogador_sem_fundo_27: -69988538848225845
+      jogador_sem_fundo_28: 2819320309248183749
+      jogador_sem_fundo_29: 5063626259554595428
+      jogador_sem_fundo_3: 8771213168564596623
+      jogador_sem_fundo_4: 7798476183704542857
+      jogador_sem_fundo_5: 6377358626722502417
+      jogador_sem_fundo_6: -1177997957599860557
+      jogador_sem_fundo_7: -4316806180887257429
+      jogador_sem_fundo_8: 2819747839946402209
+      jogador_sem_fundo_9: -7720709377977064802
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
